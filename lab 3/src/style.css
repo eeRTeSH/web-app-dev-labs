@@ -8,7 +8,7 @@ html {
     --pink-main: #ffb6c1;
     --pink-dark: #b84a6a;
     --pink-light: #fff5f7;
-    --pink-selected: #ffdbe4;  /* фон раздела, выбранного в меню */
+    --pink-selected: #ffdbe4;
 }
 
 /* вспомогательные классы для текстов и фонов */
@@ -73,15 +73,14 @@ html {
     border-color: var(--pink-dark);
 }
 
-/* ===== стили для работы сценария script.js ===== */
+/* + стили для работы сценария script.js + */
 
 /* разделы, на которые ссылается меню: плавная смена фона */
 .page-section {
     transition: background-color 0.4s ease;
 }
 
-/* раздел, выбранный в меню (класс добавляется из JS);
-   !important нужен, чтобы перекрыть классы Bootstrap bg-white и bg-light */
+/* раздел, выбранный в меню */
 .page-section.section-selected {
     background-color: var(--pink-selected) !important;
 }
@@ -90,7 +89,6 @@ html {
 #breedHead th {
     cursor: pointer;
     user-select: none;
-    /* явный фон: без него Chrome после снятия выделения может закрасить ячейку белым */
     background-color: var(--pink-main);
     transition: background-color 0.3s;
 }
@@ -105,13 +103,13 @@ html {
     text-decoration: underline;
 }
 
-/* выделение тенью содержимого ячеек столбца (класс добавляется из JS) */
+/* выделение тенью содержимого ячеек столбца */
 .column-shadow {
     text-shadow: 2px 2px 4px rgba(184, 74, 106, 0.85);
     font-weight: bold;
 }
 
-/* элементы aside: по нажатию открывается всплывающее окно */
+/* элементы aside */
 .aside-popup {
     display: block;
     cursor: pointer;
@@ -131,7 +129,7 @@ html {
     color: #888;
 }
 
-/* плавная смена цвета полей формы при подсветке из JS */
+/* плавная смена цвета полей формы при подсветке */
 #catForm .form-control,
 #catForm .form-control-range,
 #catForm .form-check-input {
