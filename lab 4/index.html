@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Записная книжка-органайзер</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Записная книжка – органайзер</h1> 
+    <p>Запиши, чтобы не забыть!</p>
+</header>
+
+<main>
+
+    <!-- календарь -->
+    <section class="calendar-panel">
+        <div class="calendar-header">
+            <button id="prev-month" class="nav-btn" title="Предыдущий месяц">&#9664;</button>
+            <h2 id="month-title">Месяц Год</h2>
+            <button id="next-month" class="nav-btn" title="Следующий месяц">&#9654;</button>
+        </div>
+
+        <div id="calendar-grid" class="calendar-grid">
+        </div>
+
+        <p class="legend">
+            <span class="legend-item legend-today"></span> — текущая дата
+            <span class="legend-item legend-has-tasks"></span> — есть дела
+        </p>
+    </section>
+
+    <!-- список дел -->
+    <section class="tasks-panel">
+        <h2 id="tasks-title">Выберите дату</h2>
+
+        <div id="tasks-list" class="tasks-list">
+            <p class="no-tasks">Нажмите на дату в календаре, чтобы увидеть список дел.</p>
+        </div>
+
+        <div id="add-task-block" class="add-task-block hidden">
+            <label for="new-task">Новое дело:</label>
+            <div class="add-task-row">
+                <input type="text" id="new-task" placeholder="Например: сдать лабораторную №4">
+                <button id="add-task-btn">Добавить</button>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; Планер. 2026</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
